@@ -137,9 +137,6 @@ Nach erfolgreicher Konfiguration und Kompilierung:
 ```bash
 ctest --test-dir build --output-on-failure
 ```
-
-> **Hinweis zum aktuellen Repository-Stand:** Die zentrale `CMakeLists.txt` referenziert mehrere Testverzeichnisse direkt im Projektstamm, während die sichtbare Repository-Struktur einen Ordner `Testing/` enthält. Falls CMake fehlende Testverzeichnisse meldet, müssen die `add_subdirectory()`-Pfade an die tatsächliche Verzeichnisstruktur angepasst werden.
-
 ## Akademischer Hintergrund
 
 Das Projekt entstand im Rahmen einer Semesterarbeit mit vier Teammitgliedern. Neben der Entwicklung einer funktionsorientierten Simulation lag der Schwerpunkt auf einem systematischen Softwareentwicklungsprozess, der objektorientierten Modellierung mit UML sowie der testgestützten Qualitätssicherung.
