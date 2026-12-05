@@ -5,6 +5,7 @@
 ![CMake](https://img.shields.io/badge/CMake-3.19%2B-064F8C?logo=cmake)
 
 ## Projektübersicht
+<img width="1200" height="958" alt="Screenshot from 2026-06-17 14-31-54" src="https://github.com/user-attachments/assets/1f1a98aa-08b0-4c50-9d7c-d293938e080e" />
 
 Staffelstab ist ein im Rahmen einer Semesterarbeit von einem vierköpfigen Team entwickeltes Softwareprojekt. Ziel ist die Simulation eines intelligenten Fitnessgeräts in Form eines Staffelstabs, das Sensordaten verarbeitet und Funktionen zur Laufkoordination, Ortung und Kommunikation modelliert.
 
